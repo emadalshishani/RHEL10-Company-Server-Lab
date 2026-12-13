@@ -1,0 +1,11 @@
+[BaseOS]
+name=BaseOS
+baseurl=file:///mnt/iso/BaseOS
+enabled=1
+gpgcheck=0
+
+[AppStream]
+name=AppStream
+baseurl=file:///mnt/iso/AppStream
+enabled=1
+gpgcheck=0
