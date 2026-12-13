@@ -1,0 +1,8 @@
+# Virtual machine disks and appliances
+*.vdi
+*.vmdk
+*.ova
+
+# SSH private keys (keep public keys)
+id_*
+!id_*.pub
