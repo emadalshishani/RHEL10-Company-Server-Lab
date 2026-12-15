@@ -28,7 +28,7 @@ Each VM also has a NAT adapter for internet access. The Host-only adapter provid
 |---|---|---|---|
 | 01 | [01-base](01-base/README.md) | Hostnames, network, local package repository, Flatpak and SSH keys | Completed and verified after reboot |
 | 02 | [02-users](02-users/README.md) | Users, groups, password aging, sudo and shared department directories | Completed and verified after reboot |
-| 03 | [03-storage](03-storage/README.md) | Partitions, LVM, file systems, persistent mounts, swap and online volume growth | Planned |
+| 03 | [03-storage](03-storage/README.md) | GPT partitions, LVM, XFS, persistent mounts, online volume growth and swap | Completed and verified after reboot |
 
 ## Repository layout
 
@@ -38,9 +38,13 @@ Each VM also has a NAT adapter for internet access. The Host-only adapter provid
 - 02-users/README.md — implementation notes, verification, troubleshooting and RHCSA objectives for user and group administration.
 - 02-users/configs/etc/profile.d/dept-umask.sh — department-member default umask.
 - 02-users/configs/etc/sudoers.d/ops — delegated sudo rule used in the lab.
-- 03-storage/ — reserved for the planned storage stage.
+- 03-storage/README.md — implementation notes, verification, troubleshooting and RHCSA objectives for storage management.
 
 The files under each stage's configs directory are reference configuration snippets for this lab. They are not automatically installed on a system.
+
+## Next stage
+
+`04-nfs-autofs`: export `/srv/dept` from the server over NFS, mount it on the client, and automate it with autofs.
 
 ## Security notes
 
