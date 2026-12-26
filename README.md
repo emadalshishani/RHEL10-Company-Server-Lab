@@ -30,6 +30,7 @@ Each VM also has a NAT adapter for internet access. The Host-only adapter provid
 | 02 | [02-users](02-users/README.md) | Users, groups, password aging, sudo and shared department directories | Completed and verified after reboot |
 | 03 | [03-storage](03-storage/README.md) | GPT partitions, LVM, XFS, persistent mounts, online volume growth and swap | Completed and verified after reboot |
 | 04 | [04-nfs-autofs](04-nfs-autofs/README.md) | NFS exports, client mounts, autofs indirect maps and NFS access controls | Completed and verified after reboot |
+| 05 | [05-selinux-firewall-web](05-selinux-firewall-web/README.md) | Apache on TCP 8081, SELinux port and file labels, and firewalld | Completed and verified after reboot |
 
 ## Repository layout
 
@@ -41,12 +42,13 @@ Each VM also has a NAT adapter for internet access. The Host-only adapter provid
 - 02-users/configs/etc/sudoers.d/ops — delegated sudo rule used in the lab.
 - 03-storage/README.md — implementation notes, verification, troubleshooting and RHCSA objectives for storage management.
 - 04-nfs-autofs/README.md — implementation notes, verification, troubleshooting and RHCSA objectives for NFS and autofs.
+- 05-selinux-firewall-web/README.md — implementation notes, verification, troubleshooting and RHCSA objectives for SELinux, firewalld and Apache.
 
 The files under each stage's configs directory are reference configuration snippets for this lab. They are not automatically installed on a system.
 
 ## Next stage
 
-`05-selinux-firewall-web`: configure an Apache web server on a non-standard port and a custom content directory, with SELinux enforcing and the firewall enabled.
+`06-operations`: scheduled jobs with `cron` and `at`, `systemd` timers, time synchronization with `chrony`, and persistent journal logs.
 
 ## Security notes
 
